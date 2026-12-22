@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f2f3f7">
+    <title>Drive | CampusCab</title>
+    <meta name="description" content="CampusCab makes campus rides easier to find, share and schedule.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="nav-wrap container">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">⌖</span>
+                <span>Campus<em>Cab</em></span>
+            </a>
+            <div class="nav-links" id="mainNavigation">
+                <a href="index.html">Home</a>
+                <a href="rides.html">Find a ride</a>
+                <a class="active" aria-current="page" href="drive.html">Drive</a>
+                <a href="community.html">Community</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="nav-actions">
+                <a class="btn btn-dark" href="rides.html">Find a ride ↗</a>
+                <button class="menu" type="button" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="mainNavigation">☰</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="page-hero container">
+            <div class="eyebrow"><b>✦</b> Have an extra seat?</div>
+            <h1>Going somewhere?<br><span>Take campus along.</span></h1>
+            <p class="lead">Offer a ride, share your route and help fellow students get where they need to go. You stay
+                in control of your trip.</p>
+        </section>
+        <section class="section container">
+            <div class="form-card">
+                <div class="kicker">Create a ride listing</div>
+                <h2 style="margin:8px 0 22px">Share your journey</h2>
+                <form id="driveForm" class="form-grid">
+                    <div class="field"><label for="from">Pickup point</label><input id="from" required
+                            placeholder="e.g. Main campus gate"></div>
+                    <div class="field"><label for="to">Destination</label><input id="to" required
+                            placeholder="e.g. Railway station"></div>
+                    <div class="field"><label for="date">Departure date</label><input id="date" type="date" required>
+                    </div>
+                    <div class="field"><label for="time">Departure time</label><input id="time" type="time" required>
+                    </div>
+                    <div class="field"><label for="seats">Available seats</label><select id="seats">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                        </select></div>
+                    <div class="field"><label for="fare">Suggested fare per seat (₹)</label><input id="fare"
+                            type="number" min="0" placeholder="e.g. 50"></div>
+                    <div class="field full"><button class="btn btn-dark" type="submit">Preview ride listing →</button>
+                        <p class="notice">This is a frontend demo. Ride publishing, student verification and requests
+                            need backend integration.</p>
+                    </div>
+                </form>
+                <p id="ridePreview" class="notice" role="status" hidden></p>
+            </div>
+        </section>
+    </main>
+    <footer class="container footer">
+        <div class="footer-row">
+            <div>
+                <a class="brand" href="index.html">
+                    <span class="brand-mark">⌖</span>
+                    <span>Campus<em>Cab</em></span>
+                </a>
+                <div class="footer-note">Your campus. Your people. Your ride.</div>
+            </div>
+            <div class="footer-links">
+                <a href="rides.html">Find a ride</a>
+                <a href="drive.html">Offer a ride</a>
+                <a href="community.html">Community</a>
+                <a href="about.html">About</a>
+            </div>
+        </div>
+        <div class="footer-note">© 2026 CampusCab · Student-first shared mobility concept</div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+</body>
+
+</html>

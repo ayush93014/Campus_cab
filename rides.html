@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f2f3f7">
+    <title>Find a ride | CampusCab</title>
+    <meta name="description" content="CampusCab makes campus rides easier to find, share and schedule.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="nav-wrap container">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">⌖</span>
+                <span>Campus<em>Cab</em></span>
+            </a>
+            <div class="nav-links" id="mainNavigation">
+                <a href="index.html">Home</a>
+                <a class="active" aria-current="page" href="rides.html">Find a ride</a>
+                <a href="drive.html">Drive</a>
+                <a href="community.html">Community</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="nav-actions">
+                <a class="btn btn-dark" href="rides.html">Find a ride ↗</a>
+                <button class="menu" type="button" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="mainNavigation">☰</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="page-hero container">
+            <div class="eyebrow"><b>✦</b> Shared journeys, made simple</div>
+            <h1>Find your next <span>campus ride.</span></h1>
+            <p class="lead">Search available rides, compare departure times and request a seat with students travelling
+                your way.</p>
+            <div class="toolbar"><input id="rideSearch" placeholder="Search destination or pickup…"
+                    aria-label="Search rides"><select id="rideTime" aria-label="Departure time">
+                    <option value="all">Any departure</option>
+                    <option value="soon">Leaving soon</option>
+                    <option value="tomorrow">Tomorrow</option>
+                </select><button class="btn btn-dark" id="rideFilter">Search rides →</button></div>
+        </section>
+        <section class="section container">
+            <div class="section-head align-left">
+                <div class="kicker">Suggested journeys</div>
+                <h2>Available campus rides</h2>
+                <p>Illustrative listings for this frontend demo.</p>
+            </div>
+            <div class="grid single-column">
+                <article class="card ride-card" data-ride data-day="soon">
+                    <div class="ride-symbol">🚘</div>
+                    <div>
+                        <h3>North Campus → City Centre</h3>
+                        <div class="ride-meta"><span class="pill">Today · 4:15 PM</span><span>3 seats
+                                left</span><span>Shared ride</span></div>
+                        <p>Pickup: Main campus gate · Approx. 12 min</p>
+                    </div>
+                    <div class="ride-price">₹45<small>per seat</small></div><button class="btn btn-gold"
+                        data-toast="Demo only: connect this action to your ride-request backend.">Request seat</button>
+                </article>
+                <article class="card ride-card" data-ride data-day="soon">
+                    <div class="ride-symbol">🚗</div>
+                    <div>
+                        <h3>Library Block → Railway Station</h3>
+                        <div class="ride-meta"><span class="pill">Today · 5:00 PM</span><span>2 seats
+                                left</span><span>Direct</span></div>
+                        <p>Pickup: Library entrance · Approx. 8 min</p>
+                    </div>
+                    <div class="ride-price">₹70<small>per seat</small></div><button class="btn btn-gold"
+                        data-toast="Demo only: connect this action to your ride-request backend.">Request seat</button>
+                </article>
+                <article class="card ride-card" data-ride data-day="tomorrow">
+                    <div class="ride-symbol">🚙</div>
+                    <div>
+                        <h3>Hostel Gate → Shopping District</h3>
+                        <div class="ride-meta"><span class="pill">Tomorrow · 11:30 AM</span><span>1 seat
+                                left</span><span>Shared ride</span></div>
+                        <p>Pickup: Hostel gate · Approx. 15 min</p>
+                    </div>
+                    <div class="ride-price">₹55<small>per seat</small></div><button class="btn btn-gold"
+                        data-toast="Demo only: connect this action to your ride-request backend.">Request seat</button>
+                </article>
+            </div>
+            <p id="noRides" class="notice" hidden>No rides match that search. Try another destination or time.</p>
+        </section>
+        <section class="section container" id="schedule">
+            <div class="community-banner">
+                <div>
+                    <div class="kicker banner-kicker">Plan ahead</div>
+                    <h2>Your schedule, your ride.</h2>
+                    <p>Need a ride for tomorrow or next week? Create a scheduled request and coordinate with other
+                        students.</p>
+                </div><button class="btn btn-gold"
+                    data-toast="Scheduling demo: connect this to your scheduled-rides workflow.">Schedule a ride
+                    →</button>
+            </div>
+        </section>
+    </main>
+    <footer class="container footer">
+        <div class="footer-row">
+            <div>
+                <a class="brand" href="index.html">
+                    <span class="brand-mark">⌖</span>
+                    <span>Campus<em>Cab</em></span>
+                </a>
+                <div class="footer-note">Your campus. Your people. Your ride.</div>
+            </div>
+            <div class="footer-links">
+                <a href="rides.html">Find a ride</a>
+                <a href="drive.html">Offer a ride</a>
+                <a href="community.html">Community</a>
+                <a href="about.html">About</a>
+            </div>
+        </div>
+        <div class="footer-note">© 2026 CampusCab · Student-first shared mobility concept</div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+</body>
+
+</html>
